@@ -1,0 +1,12 @@
+#BlueJ class context
+comment0.target=vechile
+comment0.text=\r\n\ Write\ a\ description\ of\ class\ vechile\ here.\r\n\r\n\ @author\ (your\ name)\r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=a
+comment1.target=void\ registerationnumber(int)
+comment2.params=a
+comment2.target=void\ brand(java.lang.String)
+comment3.params=a
+comment3.target=void\ price(int)
+comment4.params=a
+comment4.target=void\ numberofdoors(int)
+numComments=5

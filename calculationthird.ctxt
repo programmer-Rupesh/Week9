@@ -1,0 +1,6 @@
+#BlueJ class context
+comment0.target=calculationthird
+comment0.text=\r\n\ Write\ a\ description\ of\ class\ calculationthird\ here.\r\n\r\n\ @author\ (your\ name)\r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=a\ b
+comment1.target=void\ division(int,\ int)
+numComments=2
